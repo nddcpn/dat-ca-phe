@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đạt Cà Phê — Gia Lai Coffee Companion</title>
+  <meta name="description" content="Gia Lai robusta price tracker, phin brewing timer, and roast guide from Đạt Cà Phê, Pleiku, Gia Lai.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>☕ Đạt Cà Phê</h1>
+    <p>Gia Lai Coffee Companion — Bạn đồng hành cà phê Gia Lai</p>
+    <p>Pleiku, Gia Lai, Vietnam · Robusta, phin &amp; roast</p>
+    <span class="tag">No account · No tracking · Works offline</span>
+  </header>
+
+  <main>
+    <!-- 1. Price tracker -->
+    <section class="card" id="prices">
+      <h2>📈 Giá cà phê Robusta Gia Lai</h2>
+      <p class="sub">Gia Lai robusta price tracker — updated by hand in <code>data/prices.json</code>.</p>
+      <div class="big-price"><span id="priceValue">Loading…</span></div>
+      <p class="price-date" id="priceDate"></p>
+      <p class="price-note">Prices here are the prices Dat reports for Gia Lai robusta. Only dated, reported prices are listed — nothing is invented or estimated.</p>
+      <table id="priceTable">
+        <thead><tr><th>Date / Ngày</th><th>Price / Giá</th><th>Note / Ghi chú</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- 2. Phin timer -->
+    <section class="card timer" id="phin">
+      <h2>⏱️ Phin Timer — Hẹn giờ pha phin</h2>
+      <p class="sub">Standard phin — 25 g coffee, ~100 ml hot water (92–96°C), about 5 minutes.</p>
+      <div id="stageName">Stage 1 of 3</div>
+      <div id="time">00:30</div>
+      <p id="stageDesc"></p>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div>
+        <button id="startBtn" type="button">Start / Bắt đầu</button>
+        <button id="pauseBtn" type="button" class="secondary" disabled>Pause / Tạm dừng</button>
+        <button id="resetBtn" type="button" class="secondary">Reset / Làm lại</button>
+      </div>
+      <ol class="recipe">
+        <li><strong>Bloom — Ủ nở (0:30):</strong> 30 ml hot water over 25 g of ground coffee. Wait.</li>
+        <li><strong>Slow drip — Nhỏ giọt (4:00):</strong> top up to ~100 ml total. Let it drip slowly.</li>
+        <li><strong>Finish — Thưởng thức (0:30):</strong> stir, add ice if you like, enjoy.</li>
+      </ol>
+    </section>
+
+    <!-- 3. Roast guide + Culi -->
+    <section class="card" id="roast">
+      <h2>🔥 Roast Guide — Hướng dẫn rang</h2>
+      <p class="sub">Robusta roasts, from light to dark. Taste changes with the roast — the bean is the same Gia Lai robusta.</p>
+      <div class="roast-grid">
+        <div class="roast">
+          <h3><span class="dot light"></span>Light — Rang nhạt</h3>
+          <p>Brighter, more acidic, more of the bean's origin character. Lighter body, less bitterness. Best for tasting the farm, not for strong phin.</p>
+        </div>
+        <div class="roast">
+          <h3><span class="dot medium"></span>Medium — Rang vừa</h3>
+          <p>Balanced: chocolate and nutty notes, moderate bitterness, fuller body. The everyday roast — good in a phin and with milk.</p>
+        </div>
+        <div class="roast">
+          <h3><span class="dot dark"></span>Dark — Rang đậm</h3>
+          <p>Bold, smoky, low acidity, strong bitterness. The classic Vietnamese phin profile — stands up to condensed milk and ice.</p>
+        </div>
+      </div>
+      <div class="culi">
+        <h3>🫘 Culi Peaberry — Cà phê Culi</h3>
+        <p>Culi is a peaberry: <strong>a single round bean</strong> in each cherry, instead of the usual two flat-sided beans. A real Culi bean is round like a pea — <strong>no flat side, no centre crease</strong>. It roasts more evenly and tastes stronger and more concentrated than regular robusta.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Đạt Cà Phê · Pleiku, Gia Lai · Prices are hand-updated in <code>data/prices.json</code>.</p>
+    <p>⚠️ Nội dung mang tính trải nghiệm cá nhân và tham khảo.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
