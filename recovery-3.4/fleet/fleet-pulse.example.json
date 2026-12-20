@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "fleet-pulse",
+  "enabled": false,
+  "script_path": "~/hooks/scripts/pulse-hook.sh",
+  "prompt": "This hook is silent. No action is authorized.",
+  "poll_interval_secs": 300,
+  "script_timeout_secs": 20,
+  "delivery": {"surface":"side_chat","to":"<LOCAL_DELIVERY_TARGET>"},
+  "presentation_locale": "en-US"
+}

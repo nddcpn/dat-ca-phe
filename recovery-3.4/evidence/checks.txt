@@ -1,0 +1,9 @@
+20 Dec 2026 · disposable local review
+Input 23209 bytes, 15 members, hash matched.
+Python 3.12.16. Bash syntax and temporary-home smoke checks.
+Read-only delta applied to the clean uploaded file with --fuzz=0.
+Executed the selected messages() read path against the 19 Dec schema
+with synthetic data, then added the simulated 20 Dec acked_at column.
+Legacy done returned null. An earlier ACK survived the later done time.
+No live notifier, private proxy, desktop binary, APK, provider, service
+or deployed Hub exercised. No previous trial or custody counter touched.

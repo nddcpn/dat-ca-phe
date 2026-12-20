@@ -1,0 +1,8 @@
+{
+  "agents": {
+    "sim-team-a": {"worker":"worker-a","lane":"lane-a","skills":[]},
+    "sim-team-b": {"worker":"worker-b","lane":"lane-b","skills":[]}
+  },
+  "fleet": ["sim-fleet-01", "sim-fleet-02"],
+  "bindings": []
+}

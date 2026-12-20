@@ -1,0 +1,8 @@
+{
+  "agent": "sim-team-a",
+  "chat": "test-thread",
+  "expected_revision": 0,
+  "summary": "Synthetic brief saved. Check the original receipt before taking further action.",
+  "open_seqs": [17],
+  "open_jobs": []
+}

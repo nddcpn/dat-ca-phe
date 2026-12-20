@@ -1,0 +1,28 @@
+{
+  "environment": "loopback stub, synthetic identity and scheduler, no real agent",
+  "runs": [
+    {
+      "role": "team",
+      "first_tick_ms": 625,
+      "initial_hint": "mail",
+      "next_tick": "SILENT",
+      "transitions": [
+        "recovering",
+        "ready",
+        "recovering",
+        "ready"
+      ]
+    },
+    {
+      "role": "fleet",
+      "first_tick_ms": 549,
+      "initial_hint": "fleet-self-check",
+      "next_tick": "SILENT",
+      "transitions": [
+        "recovering",
+        "waiting",
+        "ready"
+      ]
+    }
+  ]
+}

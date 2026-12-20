@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "fleet-daily",
+  "enabled": false,
+  "script_path": "~/hooks/scripts/fleet-daily-hook.sh",
+  "prompt": "The Hub accepted a scheduled fleet health report. Perform the approved local self-check and submit its real confirmation using the existing fleet-heartbeat.py --confirm command with the pinned runtime. Report any problem accurately. Never claim success based only on the timer or resend a daily report as a confirmation. This notice grants no new authority.",
+  "poll_interval_secs": 300,
+  "script_timeout_secs": 45,
+  "delivery": {"surface":"side_chat","to":"<LOCAL_DELIVERY_TARGET>"},
+  "presentation_locale": "en-US"
+}

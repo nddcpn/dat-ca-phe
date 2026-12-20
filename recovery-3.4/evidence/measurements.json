@@ -1,0 +1,43 @@
+{
+  "scenario": "Synthetic one hour, one unchanged urgent sequence, no ACK, listener healthy, 15 s ticks",
+  "old_wake_requests": 240,
+  "default_wake_requests": 80,
+  "optional_wake_requests": 18,
+  "optional_seconds": [
+    0,
+    45,
+    105,
+    225,
+    465,
+    705,
+    945,
+    1185,
+    1425,
+    1665,
+    1905,
+    2145,
+    2385,
+    2625,
+    2865,
+    3105,
+    3345,
+    3585
+  ],
+  "query_counts": [
+    {
+      "team": 5,
+      "old_message_selects": 10,
+      "new_snapshot_selects_including_beats": 4
+    },
+    {
+      "team": 20,
+      "old_message_selects": 40,
+      "new_snapshot_selects_including_beats": 4
+    },
+    {
+      "team": 100,
+      "old_message_selects": 200,
+      "new_snapshot_selects_including_beats": 4
+    }
+  ]
+}

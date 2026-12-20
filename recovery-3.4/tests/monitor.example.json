@@ -1,0 +1,7 @@
+{
+  "agents": {
+    "sample-primary": {"worker": "worker-a", "lane": "sample-lane", "skills": ["summary"]},
+    "sample-backup": {"worker": "worker-b", "lane": "sample-lane", "skills": ["summary"]}
+  },
+  "bindings": []
+}

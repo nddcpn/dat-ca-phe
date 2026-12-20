@@ -1,0 +1,21 @@
+--- a/owner_readonly.py
++++ b/owner_readonly.py
+@@ -155,14 +155,16 @@
+     c = ro_db(MESSAGE_DB)
+     if c is None: return None
+     try:
+-        if not has_table(c, "messages"): return []
++        from delivery_fields import attach
++        c.execute("BEGIN")
++        if not has_table(c, "messages"): return None
+         rows = c.execute(
+             "SELECT seq,ts,sender,type,priority,subject,body,reply_to "
+             "FROM messages ORDER BY seq DESC LIMIT ?", (limit,)).fetchall()
+         out = []
+         for r in rows:
+             d = dict(r); d["body"] = trunc(d["body"]); out.append(d)
+-        return out
++        return attach(c, out)
+     finally: c.close()
+ 
+ def summary():

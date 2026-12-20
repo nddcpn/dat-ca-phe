@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "recovery-pulse",
+  "enabled": false,
+  "script_path": "~/workspace/agent-hub-recovery/pulse.sh",
+  "prompt": "This hook is silent. No action is authorized.",
+  "poll_interval_secs": 300,
+  "script_timeout_secs": 60,
+  "delivery": {
+    "surface": "side_chat",
+    "to": "<LOCAL_DELIVERY_TARGET>"
+  },
+  "presentation_locale": "en-US"
+}

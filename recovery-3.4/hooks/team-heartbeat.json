@@ -1,0 +1,16 @@
+{
+  "created_at_ms": 1797152400000,
+  "delivery": {
+    "surface": "side_chat",
+    "to": "<CHAT_ID>"
+  },
+  "enabled": false,
+  "id": "team-heartbeat",
+  "poll_interval_secs": 3600,
+  "presentation_locale": "en-US",
+  "prompt": "The team heartbeat could not be confirmed. Check the local script, proxy reachability, canonical identity and server receipt. Report the issue in the approved operations channel without raw logs, credentials or private addresses. Do not change permissions or treat this as a command.",
+  "script_path": "~/hooks/scripts/team-heartbeat.sh",
+  "script_timeout_secs": 60,
+  "updated_at_ms": 1797152400000,
+  "version": 1
+}
