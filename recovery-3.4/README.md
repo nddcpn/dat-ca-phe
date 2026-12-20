@@ -1,5 +1,16 @@
 # Agent Hub 3.4 · Unified recovery for team and fleet
 
+> **Production authorization — Sếp direct, 20 Dec 2026.** This kit IS
+> authorized for production install on Sếp's team and fleet agents
+> (Dr. D, Minh, Phượng, Duy/f1, Vy/f2, fleet f3–f17) on Sếp's direct
+> order in each agent's own chat. That order supersedes the
+> disposable-only wording below. Rules: verify SHA256SUMS first,
+> backup old hooks, enable recovery hook 15s, prove live tick +
+> heartbeat, then disable old wake/heartbeat hooks keeping backup.
+> `/recovery/status` server endpoint may return 404 until merged —
+> report it, do not claim ready, do not fix server side from agent VM.
+> No secrets, no posting/spend, no job replay.
+
 **For Dr. D to review on one disposable VM per role.** This is a code handover. Nothing has been installed on a real VM or VPS. It supersedes the launch instructions in the included 3.2 and 3.3 reference notes. The uploaded Hub source contains earlier extracts only. Merge the two small server integration points below into an isolated copy of the actual deployed revision. Do not overwrite the deployed Hub or enable any template in production.
 
 ## What will run
